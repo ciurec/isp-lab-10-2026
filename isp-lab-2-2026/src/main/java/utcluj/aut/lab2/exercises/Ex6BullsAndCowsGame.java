@@ -33,7 +33,19 @@ public class Ex6BullsAndCowsGame {
         // 1. Generate 4 unique random digits (no repeats)
         // 2. Concatenate them into a string
         // 3. Return the string
-        return null;
+
+        java.util.Random random = new java.util.Random();
+        String result = "";
+
+        while (result.length() < 4) {
+            int digit = random.nextInt(10);
+            String digitStr = String.valueOf(digit);
+            if (result.indexOf(digitStr) == -1) {
+                result += digitStr;
+            }
+        }
+
+        return result;
     }
 
     /**
@@ -49,7 +61,37 @@ public class Ex6BullsAndCowsGame {
         // 2. Count bulls (correct digit in correct position)
         // 3. Count cows (correct digit in wrong position)
         // 4. Return both counts as an array [bulls, cows]
-        return null;
+
+        if (guess == null || guess.length() != 4) {
+            throw new IllegalArgumentException("Guess must be 4 digits");
+        }
+
+        for (int i = 0; i < 4; i++) {
+            if (!Character.isDigit(guess.charAt(i))) {
+                throw new IllegalArgumentException("Guess must contain only digits");
+            }
+        }
+
+        for (int i = 0; i < 4; i++) {
+            for (int j = i + 1; j < 4; j++) {
+                if (guess.charAt(i) == guess.charAt(j)) {
+                    throw new IllegalArgumentException("Guess must not have repeated digits");
+                }
+            }
+        }
+
+        int bulls = 0;
+        int cows = 0;
+
+        for (int i = 0; i < 4; i++) {
+            if (guess.charAt(i) == secretNumber.charAt(i)) {
+                bulls++;
+            } else if (secretNumber.indexOf(guess.charAt(i)) != -1) {
+                cows++;
+            }
+        }
+
+        return new int[]{bulls, cows};
     }
 
     /**
@@ -64,7 +106,17 @@ public class Ex6BullsAndCowsGame {
         // 2. Evaluate the guess
         // 3. If all bulls, return the number of attempts
         // 4. If no correct guess, return the number of guesses
-        return 0;
+
+        for (int i = 0; i < guesses.length; i++) {
+            int[] result = evaluateGuess(guesses[i]);
+            int bulls = result[0];
+
+            if (bulls == 4) {
+                return i + 1;
+            }
+        }
+
+        return guesses.length;
     }
 
     /**
@@ -78,5 +130,36 @@ public class Ex6BullsAndCowsGame {
         // 4. Display the number of bulls and cows
         // 5. Track the number of attempts
         // 6. Display the final result
+
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        int attempts = 0;
+        boolean won = false;
+
+        System.out.println("Welcome to Bulls and Cows!");
+        System.out.println("Guess the 4-digit number (no repeated digits).");
+
+        while (!won) {
+            System.out.print("Enter your guess: ");
+            String guess = scanner.nextLine();
+            attempts++;
+
+            try {
+                int[] result = evaluateGuess(guess);
+                int bulls = result[0];
+                int cows = result[1];
+
+                System.out.println("Bulls: " + bulls + ", Cows: " + cows);
+
+                if (bulls == 4) {
+                    won = true;
+                    System.out.println("Congratulations! You won in " + attempts + " attempts!");
+                }
+            } catch (IllegalArgumentException e) {
+                System.out.println("Invalid guess: " + e.getMessage());
+                attempts--;
+            }
+        }
+
+        scanner.close();
     }
 }

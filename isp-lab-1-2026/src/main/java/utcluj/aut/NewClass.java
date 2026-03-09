@@ -1,4 +1,6 @@
 package utcluj.aut;
 
-public class NewClass {
+ public class NewClass {
+
 }
+

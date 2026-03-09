@@ -17,7 +17,7 @@ public class MyFirstExample {
         int b = scanner.nextInt();
         System.out.println("Sum is: " + add(a, b));
         System.out.println("Difference is: " + subtract(a, b));
-        System.out.println("Product is: " + multiply(a, b));
+//        System.out.println("Product is: " + multiply(a, b));
     }
 
     public static int add(int a, int b) {

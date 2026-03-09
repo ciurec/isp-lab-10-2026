@@ -9,6 +9,7 @@ public class Exercise1 {
 
         int year = 2020;
         System.out.println("Is " + year + " a leap year? " + isLeapYear(year));
+        System.out.println("Is " + year + " a leap year? " + isLeapYear(year));
     }
 
     static boolean isLeapYear(int year) {

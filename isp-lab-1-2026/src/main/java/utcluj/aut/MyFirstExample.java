@@ -18,6 +18,7 @@ public class MyFirstExample {
         System.out.println("Sum is: " + add(a, b));
         System.out.println("Difference is: " + subtract(a, b));
         System.out.println("Product is: " + multiply(a,b));
+//        comment to show commit functionality
     }
 
     public static int add(int a, int b) {

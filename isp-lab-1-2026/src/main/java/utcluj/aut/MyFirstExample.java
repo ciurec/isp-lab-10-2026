@@ -17,8 +17,7 @@ public class MyFirstExample {
         int b = scanner.nextInt();
         System.out.println("Sum is: " + add(a, b));
         System.out.println("Difference is: " + subtract(a, b));
-        System.out.println("Product is: " + multiply(a,b));
-//        comment to show commit functionality
+        System.out.println("Product is: " + multiply(a, b));
     }
 
     public static int add(int a, int b) {
@@ -29,7 +28,7 @@ public class MyFirstExample {
         return a - b;
     }
 
-    public static int multiply(int a, int  b ) {
-        return a*b;
+    public static int multiply(int a, int b) {
+        return a * b;
     }
 }

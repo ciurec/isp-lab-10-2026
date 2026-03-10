@@ -7,9 +7,9 @@ package utcluj.aut.exercises;
 public class Exercise1 {
     public static void main(String[] args) {
         int year = 2020;
-        System.out.println("Is " + year + " a leap year? " + isLeapYear(year));
+        System.out.println("Is " + year + " a leap year? " + isNotLeapYear(year));
     }
-    public static boolean isLeapYear(int year){
+    public static boolean isNotLeapYear(int year){
         if (year % 4 == 0 && year % 100 != 0 || year % 400 == 0) {
             return true;
         }

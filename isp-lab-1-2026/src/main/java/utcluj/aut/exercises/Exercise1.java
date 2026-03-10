@@ -6,11 +6,12 @@ package utcluj.aut.exercises;
  */
 public class Exercise1 {
     public static void main(String[] args) {
-        int year = 2020;
-        System.out.println("Is " + year + " a leap year? " + isNotLeapYear(year));
+        int year = 2021;
+        System.out.println(year + " is a leap year: " + isLeapYear(year));
+
     }
-    public static boolean isNotLeapYear(int year){
-        if (year % 4 == 0 && year % 100 != 0 || year % 400 == 0) {
+    public static boolean isLeapYear(int year){
+        if(year % 4 == 0 && year % 100 != 0 || year % 400 == 0){
             return true;
         }
         return false;

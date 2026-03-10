@@ -16,6 +16,8 @@ public class MyFirstExample {
         Scanner scanner = new Scanner(System.in);
         int a = scanner.nextInt();
         int b = scanner.nextInt();
+        System.out.println("Sum is: " + add(a, b));
+        System.out.println("Difference is: " + subtract(a, b));
     }
 
     public static int add(int a, int b) {

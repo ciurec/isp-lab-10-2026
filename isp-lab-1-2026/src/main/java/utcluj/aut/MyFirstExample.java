@@ -6,7 +6,9 @@ import java.util.Scanner;
  * MyFirstExample class is a simple class that demonstrates the usage of Java.
  */
 public class MyFirstExample {
-    public static void main(String[] args) {
+    private static final String MAX_VALUE = "Max value is: ";
+
+    public static void main(String[] args1) {
         //print in console
         System.out.println("Hello, World!");
         System.out.println("Enter two numbers: ");

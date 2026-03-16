@@ -7,8 +7,10 @@ package isp.lab3.example;
  * @version 1
  */
 public class ShopSingleton {
+
     private static final ShopSingleton INSTANCE =
             new ShopSingleton("Butique", 10);
+
     private String name;
     private int numOfEmployees;
 

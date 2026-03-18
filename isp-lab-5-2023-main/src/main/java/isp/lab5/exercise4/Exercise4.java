@@ -1,0 +1,12 @@
+package isp.lab5.exercise4;
+
+
+public class Exercise4 {
+
+    public static void main(String[] args) {
+        PaymentProcessor paymentProcessor = new PaymentProcessor();
+        TicketService ticketService = new TicketService(paymentProcessor);
+        ticketService.genererateTicket("1", 10);
+        ticketService.buyTicket("1", 10);
+    }
+}

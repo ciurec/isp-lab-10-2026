@@ -1,7 +1,8 @@
 package isp.lab5.exercise4;
 
 public class Ticket {
-    private final String ticketId;
+
+    final String ticketId;
     private final double price;
     private TicketStatus status;
 
@@ -23,20 +24,8 @@ public class Ticket {
         return status;
     }
 
-    public boolean buyTicket() {
-        if (status != TicketStatus.AVAILABLE) {
-            return false;
-        }
-        status = TicketStatus.SOLD;
-        return true;
-    }
-
-    public boolean validateTicket() {
-        if (status != TicketStatus.SOLD) {
-            return false;
-        }
-        status = TicketStatus.VALIDATED;
-        return true;
+    public void setStatus(TicketStatus status) {
+        this.status = status;
     }
 
     @Override

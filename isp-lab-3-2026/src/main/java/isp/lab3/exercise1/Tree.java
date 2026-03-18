@@ -1,41 +1,29 @@
 package isp.lab3.exercise1;
 
-import java.util.Objects;
-
 public class Tree {
 
     private int height;
 
-    Tree(int height) {
-        this.height = height;
+    public Tree() {
+        this.height = 15;
     }
 
-    public void grow(int meters) {
-        this.height += meters;
+    public void grow(int height) {
+        if (height >= 1) {
+            this.height += height;
+        } else {
+            System.out.println("Height must be greater than or equal to 1");
+        }
     }
 
     @Override
     public String toString() {
-        return "Tree {" +
+        return "Tree{" +
                 "height=" + height +
                 '}';
     }
 
-    @Override
-    public boolean equals(Object o) {
-        if (o == null || getClass() != o.getClass()) return false;
-        Tree tree = (Tree) o;
-        return height == tree.height;
-    }
-
-    @Override
-    public int hashCode() {
-        return Objects.hashCode(height);
-    }
-
     public int getHeight() {
-        return this.height;
+        return height;
     }
-
-
 }

@@ -1,6 +1,5 @@
 package isp.lab5.exercise4.old;
 
-import isp.lab5.exercise4.TicketManager;
 
 public class UserApp {
 

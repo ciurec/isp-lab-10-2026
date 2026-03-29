@@ -1,6 +1,5 @@
 package isp.lab5.exercise4.old;
 
-import isp.lab5.exercise4.TicketStatus;
 
 public class Ticket {
 

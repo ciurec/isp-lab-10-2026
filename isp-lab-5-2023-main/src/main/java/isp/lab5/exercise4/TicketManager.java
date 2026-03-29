@@ -3,12 +3,12 @@ package isp.lab5.exercise4;
 import java.util.ArrayList;
 import java.util.List;
 
-public class TicketService {
+public class TicketManager {
 
     private List<Ticket> availableTickets = new ArrayList<>();
     private final PaymentProcessor paymentProcessor;
 
-    public TicketService(PaymentProcessor paymentProcessor) {
+    public TicketManager(PaymentProcessor paymentProcessor) {
         this.paymentProcessor = paymentProcessor;
     }
 

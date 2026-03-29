@@ -1,12 +1,10 @@
 package isp.lab5.exercise4;
 
-import java.time.LocalDateTime;
-
 public class UserApp {
 
-    private TicketService ticketingService;
+    private TicketManager ticketingService;
 
-    public UserApp(TicketService ticketingService) {
+    public UserApp(TicketManager ticketingService) {
         this.ticketingService = ticketingService;
     }
 

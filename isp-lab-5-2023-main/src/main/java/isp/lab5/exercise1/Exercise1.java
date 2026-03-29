@@ -9,14 +9,11 @@ public class Exercise1 {
         Customer customer = new Customer("C-100", "Catalin", "0712345678", address);
 
         Product phone = new Product("P-101", "Phone", 2799.99, ProductCategory.ELECTRONICS);
-        Product doll = new Product("P-205", "Doll", 59.90, ProductCategory.TOYS);
+        Product doll = new Product("P-205", "Doll", 59.90, ProductCategory.BEAUTY);
 
         Order order = new Order("O-900", LocalDateTime.now(), customer);
         order.addProduct(phone);
         order.addProduct(doll);
-
-        System.out.println(address);
-        System.out.println(customer);
-        System.out.println(order);
+        System.out.println(ProductCategory.ELECTRONICS);
     }
 }

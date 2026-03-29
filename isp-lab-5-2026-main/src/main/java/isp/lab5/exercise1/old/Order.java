@@ -22,6 +22,20 @@ public class Order {
         this.products = new ArrayList<Product>();
     }
 
+    public Order(String orderId, LocalDateTime date, Customer customer, List<Product> productList) {
+        if (productList.size() != MAX_PRODUCTS) {
+            throw new IllegalArgumentException("An order must contain exactly 10 products. Provided: " + productList.size());
+        }
+        this.orderId = orderId;
+        this.date = date;
+        this.customer = customer;
+        this.products = new ArrayList<Product>(productList);
+        this.totalPrice = 0.0;
+        for (Product p : products) {
+            this.totalPrice += p.getPrice();
+        }
+    }
+
     public String getOrderId() {
         return orderId;
     }
@@ -52,15 +66,6 @@ public class Order {
 
     public List<Product> getProducts() {
         return Collections.unmodifiableList(products);
-    }
-
-    public void addProduct(Product product) {
-        if (products.size() >= MAX_PRODUCTS) {
-            throw new IllegalStateException("An order cannot contain more than 10 products.");
-        }
-
-        products.add(product);
-        totalPrice += product.getPrice();
     }
 
     @Override

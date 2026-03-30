@@ -5,4 +5,5 @@ package isp.lab5.exercise1;
  * @version 1
  */
 public class Exercise1Test {
+
 }

@@ -6,10 +6,10 @@ import java.util.List;
 public class TicketManager {
 
     private List<Ticket> availableTickets = new ArrayList<>();
-    private final PaymentProcessor paymentProcessor;
+    private final PaymentGateway paymentGateway;
 
-    public TicketManager(PaymentProcessor paymentProcessor) {
-        this.paymentProcessor = paymentProcessor;
+    public TicketManager(PaymentGateway paymentGateway) {
+        this.paymentGateway = paymentGateway;
     }
 
     public void setAvailableTickets(List<Ticket> availableTickets) {
@@ -20,7 +20,7 @@ public class TicketManager {
 
         for (Ticket ticket : availableTickets) {
             if (ticket.getTicketId().equals(ticketId) && ticket.getStatus() == TicketStatus.AVAILABLE) {
-                if (paymentProcessor.processPayment(amount, ticket.getPrice())) {
+                if (paymentGateway.processPayment(amount, ticket.getPrice())) {
                     ticket.setStatus(TicketStatus.SOLD);
                     System.out.println("Ticket " + ticketId + " bought successfully");
                     return true;

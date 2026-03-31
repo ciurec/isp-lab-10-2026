@@ -2,18 +2,16 @@ package isp.lab5.exercise2;
 
 public class SmartWatch implements Chargeable {
 
-    private final int CHARGE_RATE = 2;
-    private int batteryLevel;
-
-    @Override
-    public void charge(int duration) {
-        if (batteryLevel < MAX_BATTERY_LEVEL) {
-            this.batteryLevel += CHARGE_RATE * duration;
-        }
-    }
+    private int chargeRate = 2;
+    private int batteryLevel = 0;
 
     @Override
     public int getBatteryLevel() {
         return batteryLevel;
+    }
+
+    @Override
+    public void charge(int duration) {
+        batteryLevel += chargeRate * duration;
     }
 }

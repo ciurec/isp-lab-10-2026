@@ -11,7 +11,4 @@ public interface Chargeable {
 
     int getBatteryLevel();
 
-    default boolean isFullyCharged() {
-        return getBatteryLevel() >= MAX_BATTERY_LEVEL;
-    }
 }

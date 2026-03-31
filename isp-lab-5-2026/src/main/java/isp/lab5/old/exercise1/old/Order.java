@@ -6,7 +6,7 @@ import java.util.Collections;
 import java.util.List;
 
 public class Order {
-    private static final int MAX_PRODUCTS = 10;
+    private static final int NUMBER_OF_PRODUCTS = 10;
 
     private String orderId;
     private LocalDateTime date;
@@ -15,7 +15,7 @@ public class Order {
     private final List<Product> products;
 
     public Order(String orderId, LocalDateTime date, Customer customer, List<Product> productList) {
-        if (productList.size() != MAX_PRODUCTS || customer == null) {
+        if (productList.size() != NUMBER_OF_PRODUCTS || customer == null) {
             throw new IllegalArgumentException("An order must contain exactly 10 products. Provided: " + productList.size());
         }
         this.orderId = orderId;
@@ -25,38 +25,6 @@ public class Order {
         for (Product p : products) {
             this.totalPrice += p.getPrice();
         }
-    }
-
-    public String getOrderId() {
-        return orderId;
-    }
-
-    public void setOrderId(String orderId) {
-        this.orderId = orderId;
-    }
-
-    public LocalDateTime getDate() {
-        return date;
-    }
-
-    public void setDate(LocalDateTime date) {
-        this.date = date;
-    }
-
-    public Double getTotalPrice() {
-        return totalPrice;
-    }
-
-    public Customer getCustomer() {
-        return customer;
-    }
-
-    public void setCustomer(Customer customer) {
-        this.customer = customer;
-    }
-
-    public List<Product> getProducts() {
-        return Collections.unmodifiableList(products);
     }
 
     @Override

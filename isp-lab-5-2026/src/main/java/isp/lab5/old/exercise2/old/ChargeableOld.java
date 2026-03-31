@@ -1,4 +1,4 @@
-package isp.lab5.exercise2.old;
+package isp.lab5.old.exercise2.old;
 
 public interface ChargeableOld {
     int BATTERY_CAPACITY = 100;

@@ -1,6 +1,6 @@
-package isp.lab5.exercise2.old;
+package isp.lab5.old.exercise2.old;
 
-import isp.lab5.exercise2.Chargeable;
+import isp.lab5.old.exercise2.Chargeable;
 
 public class LaptopOld implements Chargeable {
 

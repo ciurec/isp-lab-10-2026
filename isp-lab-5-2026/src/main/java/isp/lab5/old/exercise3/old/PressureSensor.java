@@ -1,4 +1,4 @@
-package isp.lab5.exercise3.old;
+package isp.lab5.old.exercise3.old;
 
 public class PressureSensor extends Sensor {
 
@@ -19,7 +19,7 @@ public class PressureSensor extends Sensor {
 
     @Override
     public double getValue() {
-        return pressure;
+        return 0;
     }
 
     @Override

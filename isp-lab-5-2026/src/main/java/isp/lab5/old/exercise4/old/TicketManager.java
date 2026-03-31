@@ -1,4 +1,4 @@
-package isp.lab5.exercise4.old;
+package isp.lab5.old.exercise4.old;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -17,17 +17,18 @@ public class TicketManager {
     }
 
     public boolean buyTicket(String ticketId, double amount) {
-
-        for (Ticket ticket : availableTickets) {
-            if (ticket.getTicketId().equals(ticketId) && ticket.getStatus() == TicketStatus.AVAILABLE) {
-                if (paymentGateway.processPayment(amount, ticket.getPrice())) {
-                    ticket.setStatus(TicketStatus.SOLD);
-                    System.out.println("Ticket " + ticketId + " bought successfully");
-                    return true;
-                }
-            }
-        }
-        System.out.println("Ticket " + ticketId + " is not available or payment failed");
+//
+//        for (Ticket ticket : availableTickets) {
+//            if (ticket.getTicketId().equals(ticketId) && ticket.getStatus() == TicketStatus.AVAILABLE) {
+//                if (paymentGateway.processPayment(amount, ticket.getPrice())) {
+//                    ticket.setStatus(TicketStatus.SOLD);
+//                    System.out.println("Ticket " + ticketId + " bought successfully");
+//                    return true;
+//                }
+//            }
+//        }
+//        System.out.println("Ticket " + ticketId + " is not available or payment failed");
+//        return false;
         return false;
     }
 

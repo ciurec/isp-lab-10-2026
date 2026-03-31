@@ -1,6 +1,6 @@
-package isp.lab5.exercise1.old;
+package isp.lab5.old.exercise1.old;
 
-import isp.lab5.exercise1.ProductCategory;
+import isp.lab5.old.exercise1.ProductCategory;
 
 public class Product {
     private String productId;

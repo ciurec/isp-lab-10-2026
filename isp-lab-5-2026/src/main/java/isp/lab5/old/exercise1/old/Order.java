@@ -1,4 +1,4 @@
-package isp.lab5.exercise1.old;
+package isp.lab5.old.exercise1.old;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -10,27 +10,18 @@ public class Order {
 
     private String orderId;
     private LocalDateTime date;
-    private Double totalPrice;
+    private double totalPrice;
     private Customer customer;
     private final List<Product> products;
 
-    public Order(String orderId, LocalDateTime date, Customer customer) {
-        this.orderId = orderId;
-        this.date = date;
-        this.customer = customer;
-        this.totalPrice = 0.0;
-        this.products = new ArrayList<Product>();
-    }
-
     public Order(String orderId, LocalDateTime date, Customer customer, List<Product> productList) {
-        if (productList.size() != MAX_PRODUCTS) {
+        if (productList.size() != MAX_PRODUCTS || customer == null) {
             throw new IllegalArgumentException("An order must contain exactly 10 products. Provided: " + productList.size());
         }
         this.orderId = orderId;
         this.date = date;
         this.customer = customer;
-        this.products = new ArrayList<Product>(productList);
-        this.totalPrice = 0.0;
+        this.products = new ArrayList<>(productList);
         for (Product p : products) {
             this.totalPrice += p.getPrice();
         }
@@ -70,8 +61,13 @@ public class Order {
 
     @Override
     public String toString() {
-        return "Order{orderId='" + orderId + "', date=" + date + ", totalPrice=" + totalPrice
-                + ", customer=" + customer + ", products=" + products + "}";
+        return "Order{" +
+                "orderId='" + orderId + '\'' +
+                ", date=" + date +
+                ", totalPrice=" + totalPrice +
+                ", customer=" + customer +
+                ", products=" + products +
+                '}';
     }
 }
 

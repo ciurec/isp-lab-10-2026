@@ -1,4 +1,4 @@
-package isp.lab5.exercise4.old;
+package isp.lab5.old.exercise4.old;
 
 
 public class Ticket {

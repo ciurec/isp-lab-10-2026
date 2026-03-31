@@ -1,4 +1,4 @@
-package isp.lab5.exercise3.old;
+package isp.lab5.old.exercise3.old;
 
 public abstract class Sensor {
 

@@ -14,8 +14,6 @@ public class Exercise1 {
         Product product4 = new Product("P001", "T-Shirt", 19.99, ProductCategory.ELECTRONICS);
         List<Product> productList = List.of(product1, product2, product3, product4);
 
-
-
         Order order1 = new Order("O001", null, null, productList);
 
         System.out.println(productList);

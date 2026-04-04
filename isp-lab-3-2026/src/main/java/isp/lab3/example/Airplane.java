@@ -2,7 +2,7 @@ package isp.lab3.example;
 
 import java.time.LocalDateTime;
 
-public class Airplane {
+public class    Airplane {
     private String model;
     private int capacity;
     private double maxSpeed;

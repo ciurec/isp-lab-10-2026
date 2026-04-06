@@ -1,4 +1,4 @@
-package isp.lab6.exercise1.old;
+package isp.lab6.old;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,6 +1,7 @@
 package isp.lab5.old.exercise1.old;
 
 public class Address {
+
     private String street;
     private String city;
 

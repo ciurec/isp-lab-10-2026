@@ -6,6 +6,7 @@ package isp.lab5.exercise1;
 public enum ProductCategory {
     ELECTRONICS("Electronics & Gadgets"),
     FASHION("Fashion example");
+
     // todo: add the rest of the constants
 
     private String displayName;

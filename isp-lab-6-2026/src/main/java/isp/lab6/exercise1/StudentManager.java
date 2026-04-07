@@ -8,43 +8,22 @@ public class StudentManager {
     private List<Student> students = new ArrayList<>();
 
     public boolean addStudent(Student student) {
+
         return students.add(student);
     }
 
-    public boolean removeStudent(Student student) {
-        return students.remove(student);
-    }
-
-    public Double calculateAverage(Long studentId) {
-
-        Double sumOfGrades = 0.0;
-        Integer numberOfSubjects = 0;
-
-        for (Student student : students) {
-            if (student.getId().equals(studentId)) {
-
-                for (Integer grades : student.getStudentGrades().values()) {
-                    sumOfGrades += grades;
-                    numberOfSubjects++;
-                }
+    public boolean addStudentGrade(Long studentId,String subject,Integer grade){
+        for( Student student : students){
+            if (student.getId().equals(studentId)){
+               student.getGrades().put(subject,grade);
+               return true;
             }
         }
-        return numberOfSubjects.equals(0) ? 0.0 : sumOfGrades / numberOfSubjects;
-
+       return false;
     }
 
-    public boolean addStundentGrades(Long studentId, String subject, Integer grade) {
+    public void displayStudents(){
 
-        for (Student student : students) {
-            if (student.getId().equals(studentId)) {
-                student.getStudentGrades().put(subject, grade);
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public void displayAllStudents() {
         System.out.println(students);
     }
 }

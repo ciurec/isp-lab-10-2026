@@ -7,10 +7,14 @@ public class Student {
 
     private Long id;
     private String name;
-    private Map<String,Integer> studentGrades = new HashMap<>();
+    private Map<String, Integer> grades = new HashMap<>();
 
     public Student(Long id, String name) {
         this.id = id;
+        this.name = name;
+    }
+
+    public void setName(String name) {
         this.name = name;
     }
 
@@ -22,15 +26,15 @@ public class Student {
         return name;
     }
 
-    public Map<String, Integer> getStudentGrades() {
-        return studentGrades;
+    public Map<String, Integer> getGrades() {
+        return grades;
     }
 
     @Override
     public String toString() {
         return "Student{" +
                 "name='" + name + '\'' +
-                ", studentGrades=" + studentGrades +
+                ", grades=" + grades +
                 '}';
     }
 }

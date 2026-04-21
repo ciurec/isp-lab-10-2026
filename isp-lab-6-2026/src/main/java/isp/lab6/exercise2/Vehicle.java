@@ -9,7 +9,8 @@ public class Vehicle {
     private final String model;
     private final int year;
 
-    public Vehicle(String vin, String licensePlate, String make, String model, int year) {
+    public Vehicle(String vin, String licensePlate, String make,
+                   String model, int year) {
         if (vin == null || vin.trim().isEmpty()) {
             throw new IllegalArgumentException("VIN cannot be empty");
         }

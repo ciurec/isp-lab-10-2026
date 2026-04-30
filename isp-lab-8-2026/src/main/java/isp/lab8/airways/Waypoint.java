@@ -1,15 +1,15 @@
 package isp.lab8.airways;
 
+
 import lombok.*;
 
 /**
  * Example waypoint class which can be extended to be used in implementation of the exercise. Add constructor, getters, setters, etc.
  */
-@Getter
-@Setter
 @AllArgsConstructor
 @NoArgsConstructor
-@ToString
+@Getter
+@Setter
 public class Waypoint {
     private int index;
     private String name;
